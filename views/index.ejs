@@ -1,0 +1,18 @@
+    <%- include("partials/header.ejs") %>
+
+    <!-- Blog list -->
+    <main class="container blog-list">
+    <% if (posts.length > 0) { %>
+        <ul>
+        <% posts.forEach(post => { %>
+            <li>
+            <a href="/post/<%= post.id %>"><%= post.title %></a>
+            </li>
+        <% }) %>
+        </ul>
+    <% } else { %>
+        <h1>No blogs yet. Create one!</h1>
+    <% } %>
+    </main>
+
+    <%- include("partials/footer.ejs") %>

@@ -1,0 +1,9 @@
+<%- include("partials/header.ejs") %>
+
+<main class="container single-blog">
+  <h1><%= post.title %></h1>
+  <p><small>By <%= post.author %> on <%= post.date %></small></p>
+  <p><%= post.content %></p>
+</main>
+
+<%- include("partials/footer.ejs") %>
